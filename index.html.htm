@@ -48,7 +48,9 @@ body {
 
 .content {
     width: 100%;
-    max-width: 500px;
+    max-width: 1100px;
+    margin: 0 auto;    /* Posisi di tengah */
+    padding: 0 15px;   /* Jarak aman di tepi layar HP */
 }
 .cover-wrapper {
     width: 400px;
@@ -145,9 +147,15 @@ body {
 }
 
 /* Tampilan HP */
+ .content {
+  display: flex;
+  gap: 20px;
+}
+ 
 @media (max-width: 600px) {
     .content {
     width: 100%;
+    flex-direction: column;
     }
     .cover-wrapper {
     width: 90%; /* Menggunakan persen agar fleksibel mengikuti lebar HP */
